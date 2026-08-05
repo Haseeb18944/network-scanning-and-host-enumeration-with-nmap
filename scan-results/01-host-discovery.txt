@@ -1,0 +1,5 @@
+# Nmap 7.99 scan initiated Wed Aug  5 16:49:24 2026 as: /usr/lib/nmap/nmap --privileged -sn -oN scan-result/01-host-discovery.txt 150.1.7.104
+Nmap scan report for 150.1.7.104
+Host is up (0.00060s latency).
+MAC Address: 00:0C:29:AC:AD:24 (VMware)
+# Nmap done at Wed Aug  5 16:49:25 2026 -- 1 IP address (1 host up) scanned in 0.80 seconds
